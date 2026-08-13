@@ -1,6 +1,6 @@
 // Video Portfolio JavaScript - Clean Version
 
-class VideoPortfolio {
+export class VideoPortfolio {
     constructor() {
         this.lightbox = document.getElementById('lightbox');
         this.lightboxVideo = document.getElementById('lightboxVideo');

@@ -4,6 +4,8 @@
   "description": "A modern, responsive video portfolio website for professional video editing services",
   "main": "index.html",
   "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
     "start": "npx serve .",
     "dev": "python -m http.server 8000",
     "build": "echo 'No build process needed for static site'",
@@ -49,7 +51,9 @@
   "devDependencies": {
     "kill-port": "^2.0.1",
     "nodemon": "^3.1.10",
-    "serve": "^14.2.0"
+    "serve": "^14.2.0",
+    "jsdom": "^25.0.1",
+    "vitest": "^2.1.9"
   },
   "engines": {
     "node": ">=14.0.0"
