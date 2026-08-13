@@ -1,5 +1,5 @@
 // Advanced Review System with Firebase Integration
-class ReviewSystem {
+export class ReviewSystem {
     constructor() {
         this.reviews = [];
         this.currentPage = 1;
@@ -415,7 +415,8 @@ class ReviewSystem {
 }
 
 // Initialize review system
-window.reviewSystem = new ReviewSystem();
+export const reviewSystem = new ReviewSystem();
+window.reviewSystem = reviewSystem;
 
 // Global functions for HTML onclick handlers
 window.openReviewModal = () => reviewSystem.openReviewModal();
